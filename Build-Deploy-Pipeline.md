@@ -1,9 +1,7 @@
 ## Pipeline Stages
 
-*Name*: Application Build
-
+***Name***: Application Build
 *Trigger*: Application Source (go, js), Dockerfile update, 
-
 *Steps*:
 - Clone repo
 - go build # API (and cli)
