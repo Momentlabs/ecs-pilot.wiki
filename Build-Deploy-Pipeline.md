@@ -1,6 +1,6 @@
 ## Pipeline Stages
 
-*Name*: Application Build
+_Name_: Application Build
 *Tigger*: Application Source (go, js), Dockerfile update, 
 *Steps*:
 - Clone repo
