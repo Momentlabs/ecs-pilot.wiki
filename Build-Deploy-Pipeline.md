@@ -21,7 +21,7 @@
 
 **Name:** Integration Testing  
 **Trigger:** Manual (or staging set up success)  
-**Step:s**  
+**Steps:**  
    - Clone the source repo (integration testing in the same repo).
    - Run the integration tests (possibly go test, but more likely a Cucumber/capybara run).
    - Tag the candidate image as production (or perhaps tag as ProductionReady).
